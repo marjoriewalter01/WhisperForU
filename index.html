@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WhisperForU</title>
+
+    <meta name="theme-color" content="#eeeafa">
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <header class="top-header">
+            <div class="brand-icon">🔏</div>
+            <div>
+                <h1>whisperforu</h1>
+                <p>a little secret for everyone.</p>
+            </div>
+        </header>
+
+        <section class="welcome-card">
+            <span class="eyebrow">✦ PRIVATE WHISPER ✦</span>
+
+            <h2>psst!<br>you got a message.</h2>
+
+            <p>
+                Something is waiting for you.
+                Are you curious enough to open it?
+            </p>
+
+            <button id="openWhisper" class="glass-button">
+                Open whisper <span>↗</span>
+            </button>
+        </section>
+
+        <section id="whisperPopup" class="popup-overlay hidden">
+
+            <div class="glass-popup">
+
+                <div class="shine"></div>
+
+                <div class="popup-content">
+
+                    <div class="popup-icon">🔏</div>
+
+                    <span class="eyebrow">A SECRET MESSAGE</span>
+
+                    <h2>you got message!</h2>
+
+                    <p id="whisperText">
+                        Your whisper will appear here.
+                    </p>
+
+                    <button id="closeWhisper" class="glass-button">
+                        Close
+                    </button>
+
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            made with ♡ by whisperforu
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
